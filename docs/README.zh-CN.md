@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-10-blue?style=flat-square" alt="10 skills">
+  <img src="https://img.shields.io/badge/Skills-11-blue?style=flat-square" alt="11 skills">
 </p>
 
 <p align="center">
@@ -35,6 +35,7 @@ npx skills add BradleyDavel/foundations-skills --skill '*' --global
 | 技能 | 用途 |
 |---|---|
 | [ceiling-breaker](../skills/ceiling-breaker/SKILL.md) | 用可衡量的证据挑战性能上限。 |
+| [chart-craft](../skills/chart-craft/SKILL.md) | 根据 Foundations 黄金路径创建和维护 Helm Chart。 |
 | [cleantg](../skills/cleantg/SKILL.md) | 保持 Terragrunt 变更简洁可靠。 |
 | [crime-scene](../skills/crime-scene/SKILL.md) | 基于证据调查故障和安全事件。 |
 | [docdoc](../skills/docdoc/SKILL.md) | 编写清晰简洁的工程文档。 |
