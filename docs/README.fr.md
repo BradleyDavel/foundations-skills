@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-10-blue?style=flat-square" alt="10 skills">
+  <img src="https://img.shields.io/badge/Skills-11-blue?style=flat-square" alt="11 skills">
 </p>
 
 <p align="center">
@@ -35,6 +35,7 @@ Chaque compétence possède son propre répertoire et respecte le format Agent S
 | Compétence | Objectif |
 |---|---|
 | [ceiling-breaker](../skills/ceiling-breaker/SKILL.md) | Remettre en cause les limites de performance avec des preuves mesurables. |
+| [chart-craft](../skills/chart-craft/SKILL.md) | Créer et maintenir des charts Helm selon la référence Foundations. |
 | [cleantg](../skills/cleantg/SKILL.md) | Garder les modifications Terragrunt ciblées et fiables. |
 | [crime-scene](../skills/crime-scene/SKILL.md) | Enquêter sur les pannes et incidents de sécurité à partir de preuves. |
 | [docdoc](../skills/docdoc/SKILL.md) | Rédiger une documentation technique claire et concise. |
