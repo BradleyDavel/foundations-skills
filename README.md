@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT license"></a>
-  <a href="#skills"><img src="https://img.shields.io/badge/Skills-10-blue?style=flat-square" alt="10 skills"></a>
+  <a href="#skills"><img src="https://img.shields.io/badge/Skills-11-blue?style=flat-square" alt="11 skills"></a>
 </p>
 
 <p align="center">
@@ -39,6 +39,7 @@ Each skill has its own directory and follows the Agent Skills format. Skills are
 | Skill | Purpose |
 |---|---|
 | [ceiling-breaker](skills/ceiling-breaker/SKILL.md) | Challenge performance limits with measurable evidence. |
+| [chart-craft](skills/chart-craft/SKILL.md) | Create and maintain Helm charts using the Foundations golden path. |
 | [cleantg](skills/cleantg/SKILL.md) | Keep Terragrunt changes clean, scoped and reliable. |
 | [crime-scene](skills/crime-scene/SKILL.md) | Investigate failures and security incidents using evidence. |
 | [docdoc](skills/docdoc/SKILL.md) | Write clear, concise engineering documentation. |
