@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-11-blue?style=flat-square" alt="11 skills">
+  <img src="https://img.shields.io/badge/Skills-12-blue?style=flat-square" alt="12 skills">
 </p>
 
 <p align="center">
@@ -43,6 +43,7 @@ Cada habilidade tem seu próprio diretório e segue o formato Agent Skills. As i
 | [fusion-ha](../skills/fusion-ha/SKILL.md) | Combinar os melhores elementos de implementações viáveis. |
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | Criar tickets e pull requests concisos e acionáveis. |
 | [lowkey](../skills/lowkey/SKILL.md) | Evitar complexidade excessiva e expansão desnecessária do escopo. |
+| [open-house](../skills/open-house/SKILL.md) | Preparar e melhorar repositórios de código aberto com padrões práticos. |
 | [say-less](../skills/say-less/SKILL.md) | Substituir comentários redundantes por código claro e restrições. |
 | [white-label](../skills/white-label/SKILL.md) | Criar componentes portáveis e reutilizáveis. |
 
