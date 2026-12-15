@@ -60,10 +60,6 @@ Requirements:
 
 Create or maintain:
 
-- `CONTRIBUTING.md` — contribution guidelines.
-- `CODE_OF_CONDUCT.md` — community expectations.
-- `SECURITY.md` — vulnerability reporting instructions.
-- `CHANGELOG.md` — notable changes between releases.
 - `.github/ISSUE_TEMPLATE/` — relevant issue templates.
 - `.github/PULL_REQUEST_TEMPLATE.md` — PR expectations.
 - `examples/` — minimal, runnable examples where applicable.
@@ -75,7 +71,6 @@ Do not introduce generic or redundant content.
 
 - Maintain clearly versioned releases.
 - Include meaningful release notes.
-- Keep the changelog consistent with releases.
 - Preserve the project's existing versioning convention.
 - Never publish a release without authorization.
 
@@ -117,6 +112,10 @@ Do not introduce generic or redundant content.
 - Keep the repository root clean.
 - Avoid unnecessary nesting and abstraction.
 - Do not restructure existing code without justification and approval.
+- Place Helm charts under `deploy/`, including `Chart.yaml`,
+  `Chart.lock`, `values.yaml`, `charts/`, `templates/` and `examples/`.
+- Place `helmfile.yaml` at the repository root and reference
+  the chart under `./deploy`.
 
 ## 10. Security and Protection
 
