@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-11-blue?style=flat-square" alt="11 skills">
+  <img src="https://img.shields.io/badge/Skills-12-blue?style=flat-square" alt="12 skills">
 </p>
 
 <p align="center">
@@ -43,6 +43,7 @@ npx skills add BradleyDavel/foundations-skills --skill '*' --global
 | [fusion-ha](../skills/fusion-ha/SKILL.md) | 结合可行实现中的最佳部分。 |
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | 创建简洁、可执行的工单和拉取请求。 |
 | [lowkey](../skills/lowkey/SKILL.md) | 避免过度设计和不必要的范围扩张。 |
+| [open-house](../skills/open-house/SKILL.md) | 使用实用标准创建和改进开源仓库。 |
 | [say-less](../skills/say-less/SKILL.md) | 用清晰代码和约束替代冗余注释。 |
 | [white-label](../skills/white-label/SKILL.md) | 构建可移植、可复用的平台组件。 |
 
