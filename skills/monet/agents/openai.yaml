@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monet"
+  short_description: "Design, critique, and refine web and native interfaces"
+  default_prompt: "Use $monet to review this screen, fix the highest-impact issues in scope, and verify the result."
