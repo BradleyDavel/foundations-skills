@@ -37,6 +37,7 @@ npx skills add BradleyDavel/foundations-skills --skill '*' --global
 | [ceiling-breaker](../skills/ceiling-breaker/SKILL.md) | 用可衡量的证据挑战性能上限。 |
 | [chart-craft](../skills/chart-craft/SKILL.md) | 根据 Foundations 黄金路径创建和维护 Helm Chart。 |
 | [cleantg](../skills/cleantg/SKILL.md) | 保持 Terragrunt 变更简洁可靠。 |
+| [comments-aside](../skills/comments-aside/SKILL.md) | 用清晰代码和约束替代冗余注释。 |
 | [crime-scene](../skills/crime-scene/SKILL.md) | 基于证据调查故障和安全事件。 |
 | [docdoc](../skills/docdoc/SKILL.md) | 编写清晰简洁的工程文档。 |
 | [docksmith](../skills/docksmith/SKILL.md) | 优化 Docker 构建速度、镜像大小和安全性。 |
@@ -44,7 +45,6 @@ npx skills add BradleyDavel/foundations-skills --skill '*' --global
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | 创建简洁、可执行的工单和拉取请求。 |
 | [lowkey](../skills/lowkey/SKILL.md) | 避免过度设计和不必要的范围扩张。 |
 | [open-house](../skills/open-house/SKILL.md) | 使用实用标准创建和改进开源仓库。 |
-| [say-less](../skills/say-less/SKILL.md) | 用清晰代码和约束替代冗余注释。 |
 | [white-label](../skills/white-label/SKILL.md) | 构建可移植、可复用的平台组件。 |
 
 ## 贡献

@@ -41,6 +41,7 @@ Each skill has its own directory and follows the Agent Skills format. Skills are
 | [ceiling-breaker](skills/ceiling-breaker/SKILL.md) | Challenge performance limits with measurable evidence. |
 | [chart-craft](skills/chart-craft/SKILL.md) | Create and maintain Helm charts using the Foundations golden path. |
 | [cleantg](skills/cleantg/SKILL.md) | Keep Terragrunt changes clean, scoped and reliable. |
+| [comments-aside](skills/comments-aside/SKILL.md) | Replace redundant comments with clear code and constraints. |
 | [crime-scene](skills/crime-scene/SKILL.md) | Investigate failures and security incidents using evidence. |
 | [docdoc](skills/docdoc/SKILL.md) | Write clear, concise engineering documentation. |
 | [docksmith](skills/docksmith/SKILL.md) | Optimize Docker builds for speed, size and security. |
@@ -48,7 +49,6 @@ Each skill has its own directory and follows the Agent Skills format. Skills are
 | [jira-jockey](skills/jira-jockey/SKILL.md) | Create concise, actionable tickets and pull requests. |
 | [lowkey](skills/lowkey/SKILL.md) | Prevent overengineering and unnecessary scope expansion. |
 | [open-house](skills/open-house/SKILL.md) | Prepare and improve open-source repositories with practical standards. |
-| [say-less](skills/say-less/SKILL.md) | Replace redundant comments with clear code and constraints. |
 | [white-label](skills/white-label/SKILL.md) | Build portable, reusable platform components. |
 
 ## Contributing

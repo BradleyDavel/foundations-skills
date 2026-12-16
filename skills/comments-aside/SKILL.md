@@ -1,11 +1,11 @@
 ---
-name: say-less
+name: comments-aside
 description: Improves code comment quality and avoids hiding code issues with excuses or follow ups. Use while coding.
 metadata:
   stack: foundations-stack
 ---
 
-# Say Less
+# Comments Aside
 
 Code should explain what it does. Architecture decision records
 should explain why decisions were made. Types, tests and validation

@@ -142,7 +142,7 @@ Implement the smallest effective root-cause fix.
 - Address equivalent weaknesses within the authorized scope.
 - Prevent recurrence through appropriate regression tests,
   validation or enforceable constraints.
-- Respect the lowkey and say-less skills.
+- Respect the lowkey and comments-aside skills.
 
 For confirmed security incidents, evaluate the need for:
 
