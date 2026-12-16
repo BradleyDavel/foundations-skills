@@ -37,6 +37,7 @@ Chaque compétence possède son propre répertoire et respecte le format Agent S
 | [ceiling-breaker](../skills/ceiling-breaker/SKILL.md) | Remettre en cause les limites de performance avec des preuves mesurables. |
 | [chart-craft](../skills/chart-craft/SKILL.md) | Créer et maintenir des charts Helm selon la référence Foundations. |
 | [cleantg](../skills/cleantg/SKILL.md) | Garder les modifications Terragrunt ciblées et fiables. |
+| [comments-aside](../skills/comments-aside/SKILL.md) | Remplacer les commentaires redondants par du code clair et des contraintes. |
 | [crime-scene](../skills/crime-scene/SKILL.md) | Enquêter sur les pannes et incidents de sécurité à partir de preuves. |
 | [docdoc](../skills/docdoc/SKILL.md) | Rédiger une documentation technique claire et concise. |
 | [docksmith](../skills/docksmith/SKILL.md) | Optimiser la vitesse, la taille et la sécurité des builds Docker. |
@@ -44,7 +45,6 @@ Chaque compétence possède son propre répertoire et respecte le format Agent S
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | Créer des tickets et pull requests concis et exploitables. |
 | [lowkey](../skills/lowkey/SKILL.md) | Éviter la suringénierie et les extensions de périmètre inutiles. |
 | [open-house](../skills/open-house/SKILL.md) | Préparer et améliorer les dépôts open source selon des standards pratiques. |
-| [say-less](../skills/say-less/SKILL.md) | Remplacer les commentaires redondants par du code clair et des contraintes. |
 | [white-label](../skills/white-label/SKILL.md) | Créer des composants portables et réutilisables. |
 
 ## Contribuer

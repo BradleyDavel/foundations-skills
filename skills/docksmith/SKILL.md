@@ -255,7 +255,7 @@ the remaining limitations are supported by evidence.
 
 Never leave required work incomplete or hide incomplete work behind comments, follow-ups or future optimization suggestions.
 
-Follow the lowkey, say-less, docdoc and jira-jockey skills
+Follow the lowkey, comments-aside, docdoc and jira-jockey skills
 where applicable.
 
 > Do not optimize waste. Eliminate it.
