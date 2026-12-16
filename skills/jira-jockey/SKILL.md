@@ -31,15 +31,13 @@ metadata:
 
 ## Pull Requests
 
-- A good PR has the following:
-  1. A maximum four-line summary.
-  2. A bullet point list of meaningful changes.
-  3. What this fixes, improves or adds. And the end goal.
-  5. Verification performed.(verification performed means actual valueable verification not unnecessary actions/verification an agent just did with no meaning behind it.)
+- Use the target repository's GitHub PR template when drafting or revising a PR description. If it has none, use the [Foundations PR template](../../.github/PULL_REQUEST_TEMPLATE.md).
+
+- If the template is unavailable, use Summary, Changes and Verification. Summarize the problem and intended outcome in four lines or fewer. List meaningful changes as bullets and describe how you verified the outcome.
 
 - Do not list every modified file or repeat information that is immediately obvious from the diff.
 
-- Never claim that something has been tested, applied or verified without evidence.(tested means tested fully with actual value behind those tests)
+- Report only checks that directly support the stated outcome. Never claim that something was tested, applied or verified without evidence.
 
 ## General Rules
 
