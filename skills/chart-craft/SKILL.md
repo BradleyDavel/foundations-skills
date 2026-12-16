@@ -15,9 +15,11 @@ Keep Helm charts generic, predictable, and focused on one service per Helm relea
 
 ## Apply the right level of strictness
 
-When working in the reference repository, preserve its exact values sections, file layout, and override order.
+Keep all Helm charts and their values under the repository's `deploy/` directory. Keep `helmfile.yaml` at the repository root as the only Helm deployment file there. Update path references when moving charts.
 
-When working outside the reference repository, inspect the chart's existing conventions first. Apply the concepts in this skill without renaming established sections or restructuring working values unless the user asks for that migration. For a new chart, use the reference repository's structure as the recommended starting point.
+When working in the reference repository, preserve its exact values sections, layout within each chart, and override order.
+
+When working outside the reference repository, inspect the chart's existing conventions first. Apply the concepts in this skill without renaming established sections or restructuring working values unless the user asks for that migration. For a new chart, use the reference repository's internal chart structure as the recommended starting point.
 
 ## Preserve the values sections
 
