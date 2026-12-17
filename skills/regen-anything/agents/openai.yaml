@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regen Anything"
+  short_description: "Investigate, build CLIs, and migrate software to Rust"
+  default_prompt: "Use $regen-anything to inspect this software, build the requested interface or Rust implementation, and verify it against the behavior contract."
