@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "components": {
+    "investigation": {
+      "path": "investigation",
+      "version": "7.1.0",
+      "entry": "scripts/regen-inspect.mjs",
+      "source": "src"
+    },
+    "migration": {
+      "path": "migration",
+      "version": "6.1.0",
+      "source": "src",
+      "platforms": {
+        "win32-x64": {
+          "binary": "bin/win32-x64/regen-migrate.exe",
+          "sha256": "cb3b4d7dedb53607e9047a59544a351bc62aa92b2838570ffaba36aa0e286b29"
+        }
+      }
+    }
+  }
+}

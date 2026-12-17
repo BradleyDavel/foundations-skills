@@ -1,0 +1,85 @@
+---
+name: >-
+  {{ skill_name }}
+description: >-
+  {{ skill_description | indent(2) }}{# Multiline indentation adapted for Regen Anything. #}
+---
+
+# {{ skill_name }}
+
+{{ skill_intro }}
+
+## Installation
+
+This CLI is installed as part of the regen-cli-{{ software_name }} package:
+
+```bash
+pip install regen-cli-{{ software_name }}
+```
+
+**Prerequisites:**
+- Python 3.10+
+- {{ software_name }} must be installed on your system
+{% if system_package %}
+- Install {{ software_name }}: `{{ system_package }}`
+{% endif %}
+
+## Usage
+
+### Basic Commands
+
+```bash
+# Show help
+regen-cli-{{ software_name }} --help
+```
+
+{% if command_groups %}
+## Command Groups
+
+{% for group in command_groups %}
+### {{ group.name }}
+
+{{ group.description }}
+
+| Command | Description |
+|---------|-------------|
+{% for cmd in group.commands %}
+| `{{ cmd.name }}` | {{ cmd.description }} |
+{% endfor %}
+
+{% endfor %}
+{% endif %}
+{% if examples %}
+## Examples
+
+{% for example in examples %}
+### {{ example.title }}
+
+{{ example.description }}
+
+```bash
+{{ example.code }}
+```
+
+{% endfor %}
+{% endif %}
+
+## For AI Agents
+
+When using this CLI programmatically:
+
+1. Use machine-readable output when the command's help documents it.
+2. **Check return codes** - 0 for success, non-zero for errors
+3. **Parse stderr** for error messages on failure
+4. **Use absolute paths** for all file operations
+5. **Verify outputs exist** after export operations
+
+## More Information
+
+- Full documentation: See README.md in the package
+- Test coverage: See TEST.md in the package
+- Methodology: Follow the generated command contract and the Regen CLI workflow
+
+## Version
+
+{{ version }}

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-12-blue?style=flat-square" alt="12 skills">
+  <img src="https://img.shields.io/badge/Skills-13-blue?style=flat-square" alt="13 skills">
 </p>
 
 <p align="center">
@@ -45,6 +45,7 @@ npx skills add BradleyDavel/foundations-skills --skill '*' --global
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | 创建简洁、可执行的工单和拉取请求。 |
 | [lowkey](../skills/lowkey/SKILL.md) | 避免过度设计和不必要的范围扩张。 |
 | [open-house](../skills/open-house/SKILL.md) | 使用实用标准创建和改进开源仓库。 |
+| [regen-anything](../skills/regen-anything/SKILL.md) | 使用内置实现分析软件、构建 CLI 接口并验证 Rust 迁移。 |
 | [white-label](../skills/white-label/SKILL.md) | 构建可移植、可复用的平台组件。 |
 
 ## 贡献

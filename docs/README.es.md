@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-12-blue?style=flat-square" alt="12 skills">
+  <img src="https://img.shields.io/badge/Skills-13-blue?style=flat-square" alt="13 skills">
 </p>
 
 <p align="center">
@@ -45,6 +45,7 @@ Cada habilidad tiene su propio directorio y sigue el formato Agent Skills. Las i
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | Crear tickets y pull requests claros y accionables. |
 | [lowkey](../skills/lowkey/SKILL.md) | Evitar sobreingeniería y ampliaciones innecesarias del alcance. |
 | [open-house](../skills/open-house/SKILL.md) | Preparar y mejorar repositorios de código abierto con estándares prácticos. |
+| [regen-anything](../skills/regen-anything/SKILL.md) | Investigar software, crear interfaces CLI y verificar migraciones a Rust con implementaciones incluidas. |
 | [white-label](../skills/white-label/SKILL.md) | Crear componentes portables y reutilizables. |
 
 ## Contribuir

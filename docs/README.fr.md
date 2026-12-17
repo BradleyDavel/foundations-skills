@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent-Skills-cc3333?style=flat-square" alt="Agent Skills"></a>
   <a href="../LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT"></a>
-  <img src="https://img.shields.io/badge/Skills-12-blue?style=flat-square" alt="12 skills">
+  <img src="https://img.shields.io/badge/Skills-13-blue?style=flat-square" alt="13 skills">
 </p>
 
 <p align="center">
@@ -45,6 +45,7 @@ Chaque compétence possède son propre répertoire et respecte le format Agent S
 | [jira-jockey](../skills/jira-jockey/SKILL.md) | Créer des tickets et pull requests concis et exploitables. |
 | [lowkey](../skills/lowkey/SKILL.md) | Éviter la suringénierie et les extensions de périmètre inutiles. |
 | [open-house](../skills/open-house/SKILL.md) | Préparer et améliorer les dépôts open source selon des standards pratiques. |
+| [regen-anything](../skills/regen-anything/SKILL.md) | Analyser des logiciels, créer des interfaces CLI et vérifier les migrations vers Rust avec les implémentations incluses. |
 | [white-label](../skills/white-label/SKILL.md) | Créer des composants portables et réutilisables. |
 
 ## Contribuer
