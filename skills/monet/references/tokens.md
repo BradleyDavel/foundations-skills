@@ -32,6 +32,12 @@ Use one corner treatment for controls with the same purpose. For closely nested 
 
 In a dark theme, try a lighter surface for a raised menu. Add a boundary if the menu still merges with its surroundings. Keep the same icon box and stroke within a row. Let icons inherit the label color unless the icon communicates a separate state.
 
+### Give depth a purpose
+
+Decide which surface is the base plane, which is a self-contained object, and which floats above other content. Quiet inline groups can share the base surface. Give an independent object a defined edge or restrained shadow appropriate to its material. Reserve stronger depth for a layer that actually overlaps content, such as a menu or dialog. A focus or selection ring belongs to its control and should remain recognizable independently of depth.
+
+Use one dominant boundary treatment for an ordinary surface. A strong border plus a strong shadow plus a contrasting background can make secondary content look as important as the main action. Keep deliberate material treatments such as tactile launcher icons, and tune their depth as a family if refinement is needed.
+
 ## Verify
 
 Compare the same component across actual backgrounds and supported themes. Check selected plus focused, invalid plus focused, and busy plus disabled. Inspect with color removed. If state disappears, add a visible mark or text before changing the palette again.

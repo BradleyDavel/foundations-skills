@@ -4,6 +4,8 @@ Read the sequence from entry through completion or recovery. For each state, ide
 
 ## Give each string a job
 
+Before writing a string, check whether the current screen already answers its question through the surrounding content or a clearly labeled control. Omit repeated visible copy when the existing context is enough. Keep the labels needed to identify controls and distinguish their targets.
+
 | Element | Question it answers | Example |
 | --- | --- | --- |
 | Heading | Where am I? | Team access |

@@ -9,6 +9,8 @@ metadata:
 
 Start with the task a person came to complete. Give the strongest visual emphasis to the content or control that helps them do it.
 
+Every element must serve a purpose. Look at what the surrounding content, controls, placement and visual treatment already communicate before adding a heading, title, subtitle, description, badge, icon or decoration. When the same meaning is already evident, omit the repeated element. Use text to provide information the person still needs to orient, decide or act. Use visual treatment to express deliberate hierarchy or product identity. A launcher with a recognizable app grid, search, active category and result count has sufficient context already; an extra “Applications” heading repeats it. Use a visually hidden heading when document structure needs one and the visible context is sufficient.
+
 ## Set the scope
 
 Inspect the target screen, its components, and nearby examples. Use existing product guidance, design tokens, assets, and platform conventions. If the design already meets the brief, leave it intact. Read the playbook for the requested outcome, then open only the references that affect the work.
@@ -40,6 +42,8 @@ Choose the priority for each screen, even when several screens belong to the sam
 | Explore | Let the work itself lead. Keep navigation easy to find without competing with the subject. |
 
 Honor requested styles. Treat repeated cards, badges, gradients, glows, and decorative icons as clues to inspect. Keep a treatment when it carries meaning or expresses the brief. If it hides content, change its placement or contrast first.
+
+For a visual redesign, compare the composition at the intended working size before refining small details. Identify what the previous design did well and what the new composition improves in visual character, balance and task hierarchy. Keep the stronger treatment for each region. A working interface with a clean diagnostic report still needs a deliberate visual judgment.
 
 ## Refine the screen
 

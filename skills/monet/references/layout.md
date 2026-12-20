@@ -22,6 +22,14 @@ If a border is the only sign that two items belong together, first move them clo
 
 Align repeated content to the same leading edge. Give numbers a shared trailing edge. Check the visible glyph rather than trusting the icon box. Correct a misleading optical shift inside that icon without moving the whole row.
 
+### Align visible content
+
+Give each region one intended leading line. A list row that already includes its own inset needs less surrounding padding than a plain heading or paragraph. If the heading starts 24 px from the region edge and the row has 8 px of internal padding, an inset of 16 px outside the row aligns their content. A divider or selection background can still extend to the edge where that treatment belongs. Apply the same relationship to the trailing edge and in right-to-left layouts.
+
+In a toolbar, align the visible height and text baseline of fields, buttons, segmented controls and icon actions. Tune their internal padding together. Keep touch targets generous even when the glyph or visible boundary is compact. At narrow widths, the resulting rows should preserve their own alignment and the order of the primary task.
+
+For comparable records, try shared rows or columns before making individually framed cards. For independent visual objects, an image or app-icon grid may be exactly the right structure. Keep the visual object and its label together. Use a container when it expresses an independent interaction, a meaningful boundary or deliberate product character.
+
 ## Choose the point to reflow
 
 Measure minimum usable widths with real content. A list that needs 18rem and a detail view that needs 27rem require 46rem together with a 1rem gap. Use the width of the parent that actually hosts both.
