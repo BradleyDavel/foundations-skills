@@ -18,6 +18,10 @@ Ask about a gap when the answer changes the task. Whether buyers know the part n
 
 Choose a real object or process and borrow a useful property from it. A parts manual aligns dimensions across rows. An exploded diagram shows where a part fits. A label on a belt carries the exact identifier. These observations suggest different interfaces for the same inventory.
 
+Set the frame before styling individual components. Identify the regions people navigate, operate and read. Work out which regions use available space, which need a readable maximum width, which persist while content scrolls, and where each reflows. Comparable data and visual collections can use the full space available to them. Cap a short form or reading column locally inside a wider frame. Choose these widths from real content and the intended input method.
+
+For an established product, use its strongest working screen as the starting frame. A full-width search in an application launcher and the familiar icon grid beneath it already express the task. Keep their visual prominence and allocation of space when refining the design. The existing category selector and result count may already orient the person; add a visible title or another navigation region only when it contributes missing context. Change the frame only where the new composition gives the person a clearer or more useful path.
+
 Use the most informative material at the largest useful scale. Make the identifier selectable, the diagram legible, and the compatible models easy to compare. Keep key facts in live text. When the material is missing, build around evidence you have. Never imply compatibility from a similar photograph.
 
 ## Explore alternatives when the choice matters
