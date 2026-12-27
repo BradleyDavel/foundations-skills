@@ -13,7 +13,7 @@ Every element must serve a purpose. Look at what the surrounding content, contro
 
 ## Set the scope
 
-Inspect the target screen, its components, and nearby examples. Use existing product guidance, design tokens, assets, and platform conventions. If the design already meets the brief, leave it intact. Read the playbook for the requested outcome, then open only the references that affect the work.
+Inspect the target screen, its components, and nearby examples. Use existing product guidance, design tokens, assets, and platform conventions. If the design already meets the brief, leave it intact. Read the playbook for the requested outcome, then open only the references that affect the work. Consult the [UX laws](references/laws.md) when making or evaluating design decisions; apply only those relevant to the task without compromising accessibility, product identity, or usability.
 
 | Request | What to do |
 | --- | --- |
